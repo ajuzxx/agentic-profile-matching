@@ -1,0 +1,57 @@
+                           Lajita Padmanabhan                           
+    Berlin, Germany | 268-555-0168 | lajita.padmanabhan@example.com     
+                 https://lajita-padmanabhan.example.com                 
+________________________________________________________________________
+
+EMPLOYMENT HISTORY
+==================
+Senior DevOps Engineer — Cairn Analytics (London, UK)
+  Dec 2023 - Present
+  - Automated zero-downtime ingress migrations and TLS certificate automation serving 460k peak edge requests safely. Documented architecture decisions, failure modes, and runbook procedures to streamline handoff for on-call engineers supporting online marketplace search.
+  - Maintained centralized observability stacks using Apache HTTP Server and SVN covering logs, metrics, and distributed traces across supply chain demand forecasting services. Partnered with product analytics to quantify business impact over a 90-day post-launch window and prioritize follow-on reliability investments.
+  - Integrated disaster-recovery drills and automated backup verification scripts achieving RPO under 18 minutes and RTO under 30 minutes. Validated edge-case workloads using synthetic load replays in staging, preventing regressions prior to quarterly peak ad-tech real-time bidding volume.
+  - Delivered reusable infrastructure-as-code modules using Linux and Docker across 6 multi-region cloud environments, eliminating manual console drift. Partnered with product analytics to quantify business impact over a 90-day post-launch window and prioritize follow-on reliability investments.
+  - Participated in on-call rotation and mentored 5 engineers on Linux debugging, networking, and reliability patterns for property listings management. Validated edge-case workloads using synthetic load replays in staging, preventing regressions prior to quarterly peak property listings management volume.
+  - Built golden-path service templates and internal developer CLI workflows reducing onboarding time for new microservices by 28%. Documented architecture decisions, failure modes, and runbook procedures to streamline handoff for on-call engineers supporting travel and hotel booking.
+  - Engineered multi-environment GitOps synchronization workflows enforcing PR-reviewed declarative manifests for 4 engineering teams. Coordinated phased rollout with stakeholders across 4 cross-functional squads, capturing baseline telemetry before and after cutover.
+
+Cloud Infrastructure Engineer — Copperleaf Platforms (Denver, CO)
+  Jan 2022 - Nov 2023
+  - Launched centralized observability stacks using Bash and Docker covering logs, metrics, and distributed traces across ad-tech real-time bidding services. Partnered with product analytics to quantify business impact over a 90-day post-launch window and prioritize follow-on reliability investments.
+  - Led multi-environment GitOps synchronization workflows enforcing PR-reviewed declarative manifests for 8 engineering teams. Coordinated phased rollout with stakeholders across 2 cross-functional squads, capturing baseline telemetry before and after cutover.
+  - Participated in on-call rotation and mentored 3 engineers on Linux debugging, networking, and reliability patterns for cybersecurity alert triage. Coordinated phased rollout with stakeholders across 2 cross-functional squads, capturing baseline telemetry before and after cutover.
+  - Streamlined production container orchestration clusters running 27+ microservices with automated HPA scaling and pod disruption budgets. Partnered with product analytics to quantify business impact over a 90-day post-launch window and prioritize follow-on reliability investments.
+  - Refactored reusable infrastructure-as-code modules using Networking and Linux across 6 multi-region cloud environments, eliminating manual console drift. Validated edge-case workloads using synthetic load replays in staging, preventing regressions prior to quarterly peak ed-tech learning management volume.
+  - Engineered golden-path service templates and internal developer CLI workflows reducing onboarding time for new microservices by 34%. Partnered with product analytics to quantify business impact over a 90-day post-launch window and prioritize follow-on reliability investments.
+  - Delivered zero-downtime ingress migrations and TLS certificate automation serving 240k peak edge requests safely. Coordinated phased rollout with stakeholders across 5 cross-functional squads, capturing baseline telemetry before and after cutover.
+
+Associate Cloud Engineer — Mosaic Media (Amsterdam, Netherlands)
+  Jan 2020 - Dec 2021
+  - Migrated reusable infrastructure-as-code modules using Ansible and SVN across 3 multi-region cloud environments, eliminating manual console drift. Coordinated phased rollout with stakeholders across 5 cross-functional squads, capturing baseline telemetry before and after cutover.
+  - Implemented golden-path service templates and internal developer CLI workflows reducing onboarding time for new microservices by 36%. Validated edge-case workloads using synthetic load replays in staging, preventing regressions prior to quarterly peak property listings management volume.
+  - Modernized automated database failover checks and replication-lag alerts guarding stateful B2B SaaS billing workloads. Partnered with product analytics to quantify business impact over a 90-day post-launch window and prioritize follow-on reliability investments.
+  - Launched zero-downtime ingress migrations and TLS certificate automation serving 620k peak edge requests safely. Coordinated phased rollout with stakeholders across 3 cross-functional squads, capturing baseline telemetry before and after cutover.
+  - Consolidated multi-environment GitOps synchronization workflows enforcing PR-reviewed declarative manifests for 3 engineering teams. Validated edge-case workloads using synthetic load replays in staging, preventing regressions prior to quarterly peak healthcare scheduling volume.
+  - Spearheaded CI/CD release pipelines featuring immutable artifact tagging, security scanning, and canary rollbacks, cutting deploy time by 56%. Validated edge-case workloads using synthetic load replays in staging, preventing regressions prior to quarterly peak e-commerce checkout volume.
+
+
+TECHNICAL EXPERTISE
+===================
+Networking, Ansible, SVN, Nginx, Git, Linux, Bash, Apache HTTP Server, Docker
+
+TECHNICAL PROJECTS
+==================
+* Zero-Downtime CI/CD Release Engine [Docker, Ansible, Linux, Git]
+  Built standardized build, SBOM scan, signing, and progressive rollout templates reducing average release lead time from 2 days to 25 minutes. Stress-tested with synthetic online marketplace search workloads averaging 428 requests per minute.
+
+* Unified Observability Stack [Docker, Linux, Git, Nginx]
+  Deployed centralized metrics, log shipping, and SLO burn-rate alerting dashboards with PagerDuty routing and automated noisy-alert suppression. Packaged with reproducible setup instructions and automated unit checks covering 77% of core logic.
+
+
+ACADEMIC QUALIFICATIONS
+=======================
+B.S. Computer Networking — Cedarhill College of Science (2019) | GPA: 3.21/4.0
+
+PROFESSIONAL CERTIFICATIONS
+===========================
+  - AWS Certified DevOps Engineer - Professional

@@ -1,0 +1,41 @@
+[project]
+name = "agentic-profile-matching"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ajuzxx" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "cohere>=5.21.1",
+    "langchain>=1.7.1",
+    "langchain-cohere>=0.6.0",
+    "langgraph>=1.3.6",
+    "langgraph-checkpoint-sqlite>=3.2.0",
+    "numpy>=2.5.5",
+    "pdfplumber>=0.11.11",
+    "pydantic>=2.14.4",
+    "pypdf>=7.4.2",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.69.0",
+]
+
+[project.scripts]
+agentic-profile-matching = "agentic_profile_matching:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "faker>=40.83.0",
+    "pytest>=9.2.0",
+    "reportlab>=5.2.0",
+    "ruff>=0.17.8",
+]

@@ -1,0 +1,29 @@
+digraph TalentMatch {
+graph [splines=polyline,bgcolor="white",pad=.3,nodesep=.32,ranksep=.3,fontname="DejaVu Sans Bold",label="TalentMatch AI   /   One recruiter turn",labelloc=t,fontsize=20,fontcolor="#142d48"]
+node [shape=box,style="rounded,filled",fontname="DejaVu Sans",fontsize=11,color="#b3cde3",fillcolor="#edf5ff",fontcolor="#143752",margin=".16,.09"]
+edge [color="#46728a",arrowsize=.65,fontname="DejaVu Sans",fontsize=10,fontcolor="#245575"]
+start[label="START   •   Recruiter message",fillcolor="#16344e",fontcolor=white]
+router[label="Classify intent",shape=diamond,fillcolor="#ffedc2",color="#d1ad52"]
+start->router
+router->parse[label="Search or refine"]
+parse[label="Parse job description"]
+req[label="Extract or update requirements"]
+search[label="Vector + BM25 search → RRF"]
+verify[label="Check all 100 profiles"]
+rank[label="Rank eligible candidates"]
+deep[label="Analyze up to 10 matches"]
+report[label="Generate cited report"]
+parse->req->search->verify->rank->deep->report
+router->inter[label="Follow-up"]
+inter[label="Compare, explain, generate\nquestions or finalize",fillcolor="#daf4ed"]
+router->files[label="File request"]
+files[label="List, read, search\nor export",fillcolor="#daf4ed"]
+{rank=same;parse;inter;files}
+save[label="Save response and chat history",fillcolor="#daf4ed"]
+report->save
+inter->save
+files->save
+end[label="END   •   Display response",fillcolor="#16344e",fontcolor=white]
+save->end
+end:e->start:e[style=dashed,constraint=false,label="Next HR message\nsame SQLite thread"]
+}

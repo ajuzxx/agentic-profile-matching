@@ -1,0 +1,43 @@
+CYNTHIA DIAZ
+cynthia.diaz@example.com  //  (253) 555-0153  //  Atlanta, GA
+https://cynthia-diaz.example.com
+
+PROFILE
+Pragmatic Full Stack Developer (8 years) experienced in designing, testing, and operating reliable systems with CSS, JS, React and Next.js. Focused on measurable performance gains, clear technical communication, and maintainable architecture.
+
+EXPERIENCE
+Lead Product Engineer — Mosaic Cloud (Seattle, WA)
+  Jul 2024 - Present
+  - Implemented end-to-end features for digital media streaming spanning React interfaces and JS APIs, lifting workflow completion rates by 44%.
+  - Integrated relational and document data models powering searchable catalogs, cutting p95 lookup latency down to 84ms.
+  - Streamlined feature-flag rollouts and A/B instrumentation for pricing and navigation experiments across 9 product squads.
+  - Led progressive performance tuning across both SQL queries and React rendering loops, dropping page load times by 30%.
+
+Full Stack Developer — Trellis Retail (Hyderabad, India)
+  Sep 2021 - May 2024
+  - Automated billing subscription tiers, invoice PDF exports, and proration logic integrated with sandbox payment webhooks.
+  - Launched feature-flag rollouts and A/B instrumentation for pricing and navigation experiments across 4 product squads.
+
+Junior Full Stack Developer — Pinecrest Platforms (Chennai, India)
+  Oct 2018 - Jun 2021
+  - Automated background notification queues and real-time UI status updates handling 293k daily supply chain demand forecasting events.
+  - Integrated CI/CD checks covering linting, API contract validation, and UI smoke tests, reducing production hotfixes by 28%.
+  - Developed unified authentication, session refresh, and role-based permissions across web client and server services for 185k users.
+
+
+CORE COMPETENCIES
+CSS | JS | React | Next.js | MySQL | Git | HTML | Vue.js | Spring Boot | REST APIs
+
+TECHNICAL PROJECTS
+* Invoice & Expense Management Suite [React, MySQL, REST APIs, JS]
+  Engineered a multi-user billing app featuring recurring invoice generation, receipt uploads, approval workflows, and downloadable PDF statements. Improved workflow turnaround time by 43% during pilot evaluations for cloud FinOps cost tracking.
+
+* Team Polling & Retro Board [React, JS, HTML, CSS]
+  Developed a real-time retrospective tool with anonymous voting rounds, timer controls, action-item assignment, and Markdown summary exports. Stress-tested with synthetic customer support ticketing workloads averaging 674 requests per minute.
+
+
+ACADEMIC BACKGROUND
+B.S. Software Engineering — Crestmont Engineering College (2018)
+
+CREDENTIALS
+  - AWS Certified Solutions Architect - Associate

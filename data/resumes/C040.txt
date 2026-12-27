@@ -1,0 +1,57 @@
+Maria Montgomery -- maria.montgomery@example.com -- +1-239-555-0139
+Location: San Diego, CA | Portfolio: https://maria-montgomery.example.com
+------------------------------------------------------------------------
+
+:: Career Overview
+------------------
+Pragmatic Python Backend Developer (9 years) experienced in designing, testing, and operating reliable systems with Celery, PostgreSQL, JavaScript and Linux. Enjoys collaborating across product, design, and infrastructure teams to ship durable customer value.
+
+:: Employment History
+---------------------
+Lead Software Architect — Ironwood Analytics (Berlin, Germany)
+  Dec 2024 - Present
+  - Consolidated automated contract and regression test suites with Docker, elevating branch coverage from 53% to 80%.
+  - Integrated API pagination, cursor indexing, and bulk-export endpoints for enterprise tenants handling 457k+ line items.
+  - Streamlined structured observability dashboards and error budgets tied to Slack alerts, lowering mean time to recovery by 21%.
+  - Launched asynchronous job pipelines with Git and Django to process 124k daily background events with dead-letter retry guarantees.
+
+Senior Backend Engineer — Meridian Retail (Atlanta, GA)
+  Jan 2022 - Nov 2024
+  - Optimized idempotent webhook ingestion handlers for HR workforce analytics, eliminating duplicate billing records across 339k monthly events.
+  - Migrated batch ETL importers validating incoming partner payloads before persisting records into PostgreSQL with transactional rollbacks.
+
+Associate Backend Engineer — Bluepeak Data (Pune, India)
+  Jan 2018 - Dec 2021
+  - Modernized asynchronous job pipelines with PostgreSQL and JavaScript to process 475k daily background events with dead-letter retry guarantees.
+  - Streamlined modular service boundaries during a monolith decomposition project, enabling independent deployments for 4 product squads.
+  - Developed idempotent webhook ingestion handlers for freight and logistics routing, eliminating duplicate billing records across 169k monthly events.
+
+
+:: Core Competencies
+--------------------
+  Languages: JavaScript, Python, SQL
+  Frameworks & Libraries: Celery, Django, Flask, REST APIs
+  Databases & Messaging: PostgreSQL
+  Cloud & DevOps: Docker, Kubernetes, Linux
+  Testing & Tooling: Git, Pytest
+
+:: Projects
+-----------
+* Healthcare Appointment Scheduler API [Python, Django, PostgreSQL, Pytest, REST APIs]
+  Developed a clinic scheduling backend enforcing timezone-safe slot allocation, conflict detection, role-based access controls, and automated waitlist promotion workflows. Adopted for internal e-commerce checkout prototyping, reducing manual triage steps by 38%.
+
+* E-Commerce Inventory Microservice [Python, Flask, PostgreSQL, Docker]
+  Designed a stock-reservation microservice supporting optimistic locking, expiring holds, bulk catalog updates, and sub-50ms SKU availability checks under bursty flash-sale loads. Improved workflow turnaround time by 22% during pilot evaluations for HR workforce analytics.
+
+* Expense Approval Workflow API [Python, Django, Celery, REST APIs]
+  Built multi-stage approval routing for employee reimbursements with receipt validation rules, configurable policy thresholds, and scheduled reminder digests. Stress-tested with synthetic IoT sensor telemetry workloads averaging 334 requests per minute.
+
+
+:: Academic Background
+----------------------
+MCA — Westbridge Polytechnic (2017) | GPA: 3.24/4.0
+
+:: Credentials
+--------------
+  - Google Cloud Associate Cloud Engineer
+  - HashiCorp Certified: Terraform Associate

@@ -1,0 +1,34 @@
+Matthew Moore -- matthew.moore@example.com -- (226) 555-0126
+Location: Minneapolis, MN | Portfolio: https://matthew-moore.example.com
+------------------------------------------------------------------------
+
+:: Relevant Experience
+----------------------
+AI Research Intern — Lumen Media (Seattle, WA)
+  Jul 2026 - Sep 2026
+  - Automated distributed training and hyperparameter-sweep pipelines with Pandas, shortening experimentation cycles from 11h to 26h.
+  - Scaled containerized training environments and dependency locks eliminating environment drift between research and production.
+  - Launched embedding-retrieval and reranking prototypes for fintech payments processing search, lifting top-5 click-through relevance by 50%.
+
+
+:: Technical Expertise
+----------------------
+  Languages: Python
+  Frameworks & Libraries: FastAPI
+  Data & ML: Apache Airflow, Machine Learning, Pandas, PyTorch
+  Databases & Messaging: Redis
+  Cloud & DevOps: Linux
+  Testing & Tooling: Git
+
+:: Technical Projects
+---------------------
+* Handwritten Digit Recognition Web Demo [Python, Machine Learning, Git, Linux]
+  Trained a convolutional neural network in PyTorch achieving 98.7% validation accuracy and packaged it behind a containerized FastAPI inference endpoint. Packaged with reproducible setup instructions and automated unit checks covering 78% of core logic.
+
+* Automated MLOps Retraining Platform [Python, Apache Airflow, Machine Learning, Git]
+  Orchestrated weekly ingestion, drift verification, challenger training, and gated model promotion jobs with automated Slack rollback alerts. Adopted for internal B2B SaaS billing prototyping, reducing manual triage steps by 48%.
+
+
+:: Educational Credentials
+--------------------------
+M.S. Computer Science — Greenvalley University (2025)

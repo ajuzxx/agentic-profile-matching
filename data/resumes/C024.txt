@@ -1,0 +1,33 @@
+# Lisa Smith
+Raleigh, NC | lisa.smith@example.com | +1 223 555 0123 | https://lisa-smith.example.com
+
+## Career History
+SDET — Aegis Software (Amsterdam, Netherlands)
+  Nov 2024 - Present
+  - Developed reusable test-data builders and mock fixtures enabling parallel suite execution in under 4 minutes.
+  - Launched CI-integrated smoke and sanity gates blocking defective pull requests prior to shared QA deployments.
+  - Migrated BDD feature specifications aligned with product acceptance criteria to close edge-case gaps early in sprint planning.
+
+Junior QA Engineer — Beacon Pay (San Diego, CA)
+  Jan 2022 - Oct 2024
+  - Automated CI-integrated smoke and sanity gates blocking defective pull requests prior to shared QA deployments.
+  - Modernized load and stress test plans modeling 710 concurrent virtual users, uncovering database bottlenecks before launch.
+
+
+## Tech Stack
+Appium, Python, Git, API Testing, Jira, REST Assured, Regression Testing, k6, Cypress, TestNG, Selenium
+
+## Selected Projects
+* Mobile App Automation Starter [Appium, Python, Regression Testing, Git]
+  Automated core login, search, and push-notification verification paths on Android and iOS emulators with automated log capture. Stress-tested with synthetic developer productivity tooling workloads averaging 283 requests per minute.
+
+* Load & Spike Benchmarking Harness [k6, Git, Jira, API Testing]
+  Modeled realistic ramp-up, soak, and peak traffic profiles measuring p95 response curves, error thresholds, and database lock contention. Stress-tested with synthetic travel and hotel booking workloads averaging 439 requests per minute.
+
+
+## Educational Credentials
+B.E. Computer Science — Greenvalley University (2020) | GPA: 3.50/4.0
+
+## Credentials
+  - ISTQB Certified Tester - Test Automation Engineer
+  - ISTQB Certified Tester Foundation Level (CTFL)

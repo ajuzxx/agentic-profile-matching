@@ -1,0 +1,26 @@
+NICHOLAS ARNOLD
+nicholas.arnold@example.com  //  +1 235 555 0135  //  Minneapolis, MN
+https://nicholas-arnold.example.com
+
+TECHNICAL SKILLS
+Angular | CSS | HTML | Sass | GraphQL | Next.js | Accessibility | JavaScript | REST APIs | Git | Node.js | Tailwind CSS
+
+PROJECTS
+* Financial Portfolio Tracker UI [JavaScript, Tailwind CSS, REST APIs, HTML]
+  Engineered interactive allocation charts, watchlist sorting, multi-currency toggles, and responsive mobile cards backed by live polling hooks. Stress-tested with synthetic online marketplace search workloads averaging 782 requests per minute.
+
+* Legacy Portal Modernization [JavaScript, HTML, CSS, Sass]
+  Refactored mission-critical reporting screens with modular stylesheets, accessible tables, and faster client-side filtering across legacy browsers. Packaged with reproducible setup instructions and automated unit checks covering 79% of core logic.
+
+* Collaborative Kanban Workspace [JavaScript, HTML, CSS, Git]
+  Developed a drag-and-drop task board supporting keyboard shortcuts, optimistic card reordering, inline commenting, and offline draft recovery. Stress-tested with synthetic customer support ticketing workloads averaging 381 requests per minute.
+
+* Enterprise Admin Portal [Angular, Sass, REST APIs, JavaScript]
+  Implemented a role-aware operations portal featuring dynamic permission menus, bulk CSV onboarding wizards, and automated Cypress E2E flows. Adopted for internal fintech payments processing prototyping, reducing manual triage steps by 43%.
+
+
+ACADEMIC QUALIFICATIONS
+B.S. Computer Science — Westbridge Polytechnic (2026)
+
+PROFESSIONAL CERTIFICATIONS
+  - Meta Front-End Developer Professional Certificate

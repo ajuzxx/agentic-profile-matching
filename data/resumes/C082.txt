@@ -1,0 +1,47 @@
+========================================================================
+  DIANA FOSTER
+  Seattle, WA | +1 211 555 0181 | diana.foster@example.com
+  https://diana-foster.example.com
+========================================================================
+
+[ ABOUT ME ]
+----------------------------------------
+Results-driven Java Backend Developer with 4 years of experience building scalable solutions using SQL, Java, REST APIs and Git. Enjoys collaborating across product, design, and infrastructure teams to ship durable customer value.
+
+[ CAREER HISTORY ]
+----------------------------------------
+Senior Java Developer — Alder Data (Minneapolis, MN)
+  Oct 2024 - Present
+  - Migrated resilience patterns including circuit breakers, bulkheads, and exponential retries across downstream telecom usage metering APIs.
+  - Guided 3 junior developers on clean layering, SOLID design, and database deadlock troubleshooting within customer support ticketing.
+  - Developed secure authentication and RBAC authorization filters across 10 internal services handling 61k active users.
+
+Java Software Engineer — Keystone Security (Berlin, Germany)
+  Jan 2023 - Sep 2024
+  - Integrated audit-trail persistence for regulated B2B SaaS billing workflows, meeting internal compliance checks ahead of schedule.
+  - Led fault-tolerant backend microservices for healthcare scheduling built on Python and AWS, sustaining 99.99% service availability.
+  - Delivered automated unit and integration coverage using AWS and Spring Security, pushing critical payment module coverage above 90%.
+
+
+[ TECH STACK ]
+----------------------------------------
+  Languages: Java, Python, SQL
+  Frameworks & Libraries: REST APIs, React, Spring Data JPA, Spring Security
+  Cloud & DevOps: AWS, CI/CD, Microservices
+  Testing & Tooling: Git, Gradle, Maven
+
+[ TECHNICAL PROJECTS ]
+----------------------------------------
+* Hospital Lab Results API [Java, Spring Security, REST APIs, Git]
+  Developed a secure lab-report backend with fine-grained provider permissions, encrypted field handling, and paginated diagnostic history endpoints. Stress-tested with synthetic e-commerce checkout workloads averaging 510 requests per minute.
+
+* Rate-Limited Partner API Proxy [Java, AWS, REST APIs, Git]
+  Delivered a gateway enforcing per-tier token-bucket quotas, request tracing IDs, circuit-breaker fallbacks, and automated latency alerts. Adopted for internal digital media streaming prototyping, reducing manual triage steps by 36%.
+
+* Insurance Claims Workflow Service [Java, Spring Data JPA, REST APIs, Git]
+  Engineered a multi-step claims adjudication backend encapsulating document verification states, SLA escalation timers, and Mockito-verified service contracts. Improved workflow turnaround time by 34% during pilot evaluations for B2B SaaS billing.
+
+
+[ ACADEMIC BACKGROUND ]
+----------------------------------------
+M.S. Computer Science — Clearwater Technological University (2022)

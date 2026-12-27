@@ -1,0 +1,330 @@
+{
+  "reference_date": "2026-12",
+  "total_queries": 12,
+  "queries": [
+    {
+      "query_id": "Q01",
+      "query": "Python developers with Django and 3+ years experience.",
+      "eligibility_criteria": {
+        "description": "Job role is Python Backend Developer or Full Stack Developer; candidate skills include both Python and Django; total_experience_years >= 3.",
+        "job_roles": [
+          "Python Backend Developer",
+          "Full Stack Developer"
+        ],
+        "required_skills_all": [
+          "Python",
+          "Django"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 3,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C033",
+        "C040",
+        "C063",
+        "C075",
+        "C086",
+        "C092"
+      ],
+      "expected_count": 6
+    },
+    {
+      "query_id": "Q02",
+      "query": "React developers with TypeScript.",
+      "eligibility_criteria": {
+        "description": "Any engineering role whose canonical skills include both React and TypeScript (including aliases like React.js / TS and project-only mentions).",
+        "job_roles": [],
+        "required_skills_all": [
+          "React",
+          "TypeScript"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 0,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C001",
+        "C002",
+        "C006",
+        "C013",
+        "C014",
+        "C087"
+      ],
+      "expected_count": 6
+    },
+    {
+      "query_id": "Q03",
+      "query": "Freshers with Python and machine learning projects.",
+      "eligibility_criteria": {
+        "description": "total_experience_years == 0; canonical skills include Python; at least one project uses an ML technology (Machine Learning, PyTorch, TensorFlow, Scikit-learn, XGBoost, LightGBM, Hugging Face, Transformers, or Natural Language Processing).",
+        "job_roles": [],
+        "required_skills_all": [
+          "Python"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 0,
+        "max_experience_years": 0,
+        "project_skill_any": [
+          "Hugging Face",
+          "LightGBM",
+          "Machine Learning",
+          "Natural Language Processing",
+          "PyTorch",
+          "Scikit-learn",
+          "TensorFlow",
+          "Transformers",
+          "XGBoost"
+        ]
+      },
+      "expected_candidate_ids": [
+        "C027",
+        "C035",
+        "C046"
+      ],
+      "expected_count": 3
+    },
+    {
+      "query_id": "Q04",
+      "query": "DevOps engineers with Docker and Kubernetes.",
+      "eligibility_criteria": {
+        "description": "Job role is DevOps Engineer; canonical skills include both Docker and Kubernetes (including K8s alias).",
+        "job_roles": [
+          "DevOps Engineer"
+        ],
+        "required_skills_all": [
+          "Docker",
+          "Kubernetes"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 0,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C003",
+        "C018",
+        "C029",
+        "C039"
+      ],
+      "expected_count": 4
+    },
+    {
+      "query_id": "Q05",
+      "query": "Java developers with Spring Boot and 5+ years experience.",
+      "eligibility_criteria": {
+        "description": "Job role is Java Backend Developer or Full Stack Developer; canonical skills include both Java and Spring Boot; total_experience_years >= 5.",
+        "job_roles": [
+          "Java Backend Developer",
+          "Full Stack Developer"
+        ],
+        "required_skills_all": [
+          "Java",
+          "Spring Boot"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 5,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C028",
+        "C083",
+        "C095"
+      ],
+      "expected_count": 3
+    },
+    {
+      "query_id": "Q06",
+      "query": "Backend developers with Redis and PostgreSQL.",
+      "eligibility_criteria": {
+        "description": "Job role is Python Backend Developer or Java Backend Developer; canonical skills include both Redis and PostgreSQL (including Postgres alias).",
+        "job_roles": [
+          "Python Backend Developer",
+          "Java Backend Developer"
+        ],
+        "required_skills_all": [
+          "Redis",
+          "PostgreSQL"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 0,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C007",
+        "C012",
+        "C066",
+        "C093",
+        "C098"
+      ],
+      "expected_count": 5
+    },
+    {
+      "query_id": "Q07",
+      "query": "Data scientists with SQL and Pandas.",
+      "eligibility_criteria": {
+        "description": "Job role is Data Scientist; canonical skills include both SQL and Pandas.",
+        "job_roles": [
+          "Data Scientist"
+        ],
+        "required_skills_all": [
+          "SQL",
+          "Pandas"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 0,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C005",
+        "C008",
+        "C011",
+        "C015",
+        "C035",
+        "C046",
+        "C058",
+        "C064",
+        "C078",
+        "C090"
+      ],
+      "expected_count": 10
+    },
+    {
+      "query_id": "Q08",
+      "query": "Full stack developers with React and Django.",
+      "eligibility_criteria": {
+        "description": "Job role is Full Stack Developer; canonical skills include both React and Django.",
+        "job_roles": [
+          "Full Stack Developer"
+        ],
+        "required_skills_all": [
+          "React",
+          "Django"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 0,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C006",
+        "C013",
+        "C014",
+        "C033"
+      ],
+      "expected_count": 4
+    },
+    {
+      "query_id": "Q09",
+      "query": "QA engineers with Selenium.",
+      "eligibility_criteria": {
+        "description": "Job role is QA Engineer; canonical skills include Selenium.",
+        "job_roles": [
+          "QA Engineer"
+        ],
+        "required_skills_all": [
+          "Selenium"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 0,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C024",
+        "C037",
+        "C051"
+      ],
+      "expected_count": 3
+    },
+    {
+      "query_id": "Q10",
+      "query": "ML engineers with PyTorch and deployment experience.",
+      "eligibility_criteria": {
+        "description": "Job role is ML Engineer; canonical skills include PyTorch and at least one deployment/serving skill (Docker, Kubernetes, FastAPI, TorchServe, ONNX, Triton, AWS SageMaker, MLOps, or Model Deployment).",
+        "job_roles": [
+          "ML Engineer"
+        ],
+        "required_skills_all": [
+          "PyTorch"
+        ],
+        "required_skills_any": [
+          "AWS SageMaker",
+          "Docker",
+          "FastAPI",
+          "Kubernetes",
+          "MLOps",
+          "Model Deployment",
+          "ONNX",
+          "TorchServe",
+          "Triton"
+        ],
+        "min_experience_years": 0,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C010",
+        "C019",
+        "C025",
+        "C027"
+      ],
+      "expected_count": 4
+    },
+    {
+      "query_id": "Q11",
+      "query": "Senior engineers (6+ years) with AWS and Docker experience.",
+      "eligibility_criteria": {
+        "description": "Any engineering role with total_experience_years >= 6 and canonical skills including both AWS and Docker.",
+        "job_roles": [],
+        "required_skills_all": [
+          "AWS",
+          "Docker"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 6,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C011",
+        "C013",
+        "C018",
+        "C022",
+        "C025",
+        "C042"
+      ],
+      "expected_count": 6
+    },
+    {
+      "query_id": "Q12",
+      "query": "Frontend developers experienced with JavaScript and Tailwind CSS.",
+      "eligibility_criteria": {
+        "description": "Job role is Frontend Developer; canonical skills include both JavaScript (including JS alias) and Tailwind CSS (including Tailwind alias).",
+        "job_roles": [
+          "Frontend Developer"
+        ],
+        "required_skills_all": [
+          "JavaScript",
+          "Tailwind CSS"
+        ],
+        "required_skills_any": [],
+        "min_experience_years": 0,
+        "max_experience_years": null,
+        "project_skill_any": []
+      },
+      "expected_candidate_ids": [
+        "C001",
+        "C002",
+        "C020",
+        "C036"
+      ],
+      "expected_count": 4
+    }
+  ]
+}

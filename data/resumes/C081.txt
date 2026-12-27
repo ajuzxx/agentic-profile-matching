@@ -1,0 +1,55 @@
+                               Sara Dugar                               
+         Atlanta, GA | +1 210 555 0180 | sara.dugar@example.com         
+                     https://sara-dugar.example.com                     
+________________________________________________________________________
+
+ABOUT ME
+========
+Pragmatic Full Stack Developer (10 years) experienced in designing, testing, and operating reliable systems with MongoDB, Tailwind CSS, React and FastAPI. Strong track record balancing rapid feature iteration with observability, reliability, and code quality.
+
+CAREER HISTORY
+==============
+Tech Lead - Web Platform — Summit Media (Chennai, India)
+  Feb 2024 - Present
+  - Architected shared validation schemas across frontend and backend boundaries, eliminating mismatch bugs between client and server.
+  - Streamlined containerized local and staging stacks using JavaScript, cutting new-developer environment setup from 2 days to 8 minutes.
+  - Built internal operations consoles enabling support teams to resolve property listings management escalations 56% faster without DB access.
+  - Modernized unified authentication, session refresh, and role-based permissions across web client and server services for 170k users.
+
+Tech Lead - Web Platform — Cedar Platforms (Minneapolis, MN)
+  Mar 2021 - Jan 2024
+  - Optimized feature-flag rollouts and A/B instrumentation for pricing and navigation experiments across 3 product squads.
+  - Migrated end-to-end features for online marketplace search spanning Git interfaces and CSS APIs, lifting workflow completion rates by 17%.
+
+Product Engineer — Lattice Retail (Atlanta, GA)
+  Sep 2018 - Jan 2021
+  - Engineered background notification queues and real-time UI status updates handling 313k daily ed-tech learning management events.
+  - Optimized relational and document data models powering searchable catalogs, cutting p95 lookup latency down to 55ms.
+  - Consolidated shared validation schemas across frontend and backend boundaries, eliminating mismatch bugs between client and server.
+
+Junior Full Stack Developer — Saffron Networks (London, UK)
+  Dec 2016 - Aug 2018
+  - Owned online marketplace search features from initial technical discovery through production monitoring and iterative post-launch polish.
+  - Maintained CI/CD checks covering linting, API contract validation, and UI smoke tests, reducing production hotfixes by 41%.
+
+
+TECH STACK
+==========
+MongoDB, Tailwind CSS, React, FastAPI, Git, CSS, HTML, JavaScript, REST APIs
+
+KEY PROJECTS
+============
+* Team Polling & Retro Board [React, MongoDB, JavaScript, HTML]
+  Developed a real-time retrospective tool with anonymous voting rounds, timer controls, action-item assignment, and Markdown summary exports. Adopted for internal digital media streaming prototyping, reducing manual triage steps by 34%. Leveraged Redux inside the core processing layer to keep local and staging runs consistent.
+
+* Course Learning Management System [React, FastAPI, JavaScript]
+  Delivered an LMS enabling instructors to publish modules, quizzes, and grading rubrics while tracking learner progress charts across cohorts. Improved workflow turnaround time by 22% during pilot evaluations for property listings management. Extended the architecture with PostgreSQL, replacing brittle manual steps with scripted checks.
+
+
+ACADEMIC BACKGROUND
+===================
+M.S. Computer Science — Suncrest University (2016) | GPA: 3.81/4.0
+
+CREDENTIALS
+===========
+  - Meta Full-Stack Engineer Certificate

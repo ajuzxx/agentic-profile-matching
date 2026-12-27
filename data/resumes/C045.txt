@@ -1,0 +1,32 @@
+LEWIS KELLY
+lewis.kelly@example.com  //  244-555-0144  //  Hyderabad, India
+https://lewis-kelly.example.com
+
+PROFILE
+Pragmatic Python Backend Developer (1 year) experienced in designing, testing, and operating reliable systems with Git, Python, Linux and REST APIs. Focused on measurable performance gains, clear technical communication, and maintainable architecture.
+
+WORK EXPERIENCE
+Python Developer — Cobalt Media (Raleigh, NC)
+  Jan 2026 - Present
+  - Developed containerized deployment workflows using Git and Flask, trimming release rollback recovery time to under 17 minutes.
+  - Delivered high-throughput services for customer support ticketing using Flask and Python, cutting p95 latency by 45% under 570 req/s peak traffic.
+  - Collaborated closely with frontend and product teams on property listings management to define SLAs, backward-compatible contracts, and phased rollout flags.
+  - Streamlined schema migrations and query-tuning workflows in Linux, shrinking report generation time from 7s down to 1s.
+
+
+TECH STACK
+Git | Python | Linux | REST APIs | MySQL | Postgres | Flask
+
+TECHNICAL PROJECTS
+* Expense Approval Workflow API [Python, MySQL, REST APIs, Postgres]
+  Built multi-stage approval routing for employee reimbursements with receipt validation rules, configurable policy thresholds, and scheduled reminder digests. Packaged with reproducible setup instructions and automated unit checks covering 88% of core logic. Incorporated Microservices into the production delivery path after benchmarking against simpler alternatives.
+
+* E-Commerce Inventory Microservice [Python, Flask, Postgres, REST APIs]
+  Designed a stock-reservation microservice supporting optimistic locking, expiring holds, bulk catalog updates, and sub-50ms SKU availability checks under bursty flash-sale loads. Stress-tested with synthetic HR workforce analytics workloads averaging 305 requests per minute. Extended the architecture with Google Cloud, replacing brittle manual steps with scripted checks.
+
+* Job Queue Telemetry Console API [Python, Flask, MySQL, Postgres]
+  Shipped a REST API tracking worker throughput, stuck-job alerts, and SLA breach trends across heterogeneous background task queues. Adopted for internal ed-tech learning management prototyping, reducing manual triage steps by 49%.
+
+
+ACADEMIC BACKGROUND
+M.S. Software Engineering — Highland State University (2024)

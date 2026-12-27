@@ -1,0 +1,38 @@
+                             Mohamed James                              
+     Dublin, Ireland | +1 217 555 0187 | mohamed.james@example.com      
+                   https://mohamed-james.example.com                    
+________________________________________________________________________
+
+CAREER HISTORY
+==============
+Junior ML Engineer — Brightpath Systems (Denver, CO)
+  Jan 2026 - Present
+  - Authored runbooks covering model rollback, feature staleness recovery, and drift escalation procedures for freight and logistics routing.
+  - Modernized latency/throughput load-testing harnesses and autoscaling policies tailored for spiky IoT sensor telemetry inference traffic.
+  - Built quantization and batching optimizations that slashed GPU serving spend by 54% with under 0.5% accuracy delta.
+  - Optimized low-latency model-serving APIs for healthcare scheduling using MLflow and MLOps, maintaining p99 inference under 91ms at 200 req/s.
+
+
+SKILLS & TOOLS
+==============
+Git, MLOps, Redis, Python, Linux, Machine Learning, Transformers, sklearn, MLflow
+
+KEY PROJECTS
+============
+* Fraud Detection Real-Time Scorer [Python, sklearn, Redis, Machine Learning]
+  Productionized an ensemble scorer combining online Redis feature lookups with sub-30ms REST scoring, shadow logging, and precision-recall monitoring. Packaged with reproducible setup instructions and automated unit checks covering 77% of core logic.
+
+* Semantic Search & Reranker API [Python, Transformers, Redis, Machine Learning]
+  Engineered a bi-encoder retrieval and cross-encoder reranking microservice featuring Redis embedding caches, batch inference, and latency SLO dashboards. Improved workflow turnaround time by 47% during pilot evaluations for travel and hotel booking.
+
+* LLM Prompt Evaluation Harness [Python, MLOps, Machine Learning, Git]
+  Implemented a regression evaluation runner scoring prompt variants across golden datasets, storing rubric breakdowns and token-cost curves. Stress-tested with synthetic developer productivity tooling workloads averaging 440 requests per minute.
+
+
+EDUCATION
+=========
+B.Tech Computer Science — Westbridge Polytechnic (2024)
+
+CREDENTIALS
+===========
+  - AWS Certified Machine Learning - Specialty

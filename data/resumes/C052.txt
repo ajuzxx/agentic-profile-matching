@@ -1,0 +1,49 @@
+Christopher Hall -- christopher.hall@example.com -- +1-251-555-0151
+Location: New York, NY | Portfolio: https://christopher-hall.example.com
+------------------------------------------------------------------------
+
+:: Profile
+----------
+Pragmatic Frontend Developer (4 years) experienced in designing, testing, and operating reliable systems with JavaScript, Angular, CSS and Jest. Enjoys collaborating across product, design, and infrastructure teams to ship durable customer value.
+
+:: Career History
+-----------------
+Senior Frontend Developer — Lattice Health (Hyderabad, India)
+  Mar 2025 - Sep 2026
+  - Developed design-token pipelines bridging Figma specs and Git utility classes, accelerating design-to-prod handoff by 26%.
+  - Streamlined real-time notification banners and inline validation UX for high-stakes supply chain demand forecasting checkout and onboarding forms.
+  - Spearheaded responsive, accessible web interfaces for IoT sensor telemetry using JavaScript and Jest, serving 203k monthly active users.
+  - Conducted UX reviews and paired with backend engineers on online marketplace search to tighten API response shapes and eliminate redundant round trips.
+
+Associate UI Engineer — Keystone Solutions (London, UK)
+  Oct 2022 - Feb 2025
+  - Migrated real-time notification banners and inline validation UX for high-stakes online marketplace search checkout and onboarding forms.
+  - Built internationalization and localized currency/date formatting supporting rollout across 5 regional markets.
+  - Integrated code-splitting, lazy loading, and bundle-size budgets that lowered Largest Contentful Paint from 18s to 2s.
+
+
+:: Tech Stack
+-------------
+  Languages: CSS, HTML, JavaScript
+  Frameworks & Libraries: Angular, Node.js, REST APIs
+  Testing & Tooling: Figma, Git, Jest
+
+:: Selected Projects
+--------------------
+* Financial Portfolio Tracker UI [JavaScript, REST APIs, HTML, CSS]
+  Engineered interactive allocation charts, watchlist sorting, multi-currency toggles, and responsive mobile cards backed by live polling hooks. Packaged with reproducible setup instructions and automated unit checks covering 88% of core logic.
+
+* Legacy Portal Modernization [JavaScript, HTML, CSS, Git]
+  Refactored mission-critical reporting screens with modular stylesheets, accessible tables, and faster client-side filtering across legacy browsers. Packaged with reproducible setup instructions and automated unit checks covering 80% of core logic.
+
+* Collaborative Kanban Workspace [JavaScript, HTML, CSS, Git]
+  Developed a drag-and-drop task board supporting keyboard shortcuts, optimistic card reordering, inline commenting, and offline draft recovery. Adopted for internal HR workforce analytics prototyping, reducing manual triage steps by 23%.
+
+
+:: Educational Credentials
+--------------------------
+B.Tech Information Technology — Highland State University (2022)
+
+:: Licenses & Certifications
+----------------------------
+  - AWS Certified Cloud Practitioner

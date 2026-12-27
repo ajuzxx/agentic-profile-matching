@@ -1,0 +1,44 @@
+# Bina Patla
+Vancouver, Canada | bina.patla@example.com | +1-225-555-0125 | https://bina-patla.example.com
+
+## Profile
+Veteran Frontend Developer bringing 11 years of dependable delivery across mature production stacks centered on Sass, CSS, AngularJS and JavaScript (ES6+). Track record of keeping mission-critical applications reliable under strict compliance and uptime commitments.
+
+## Work Experience
+Principal Frontend Architect — Osprey Pay (Seattle, WA)
+  Mar 2023 - Present
+  - Led internationalization and localized currency/date formatting supporting rollout across 4 regional markets.
+  - Scaled progressive migration of legacy views onto modern SVN architecture with zero disruption to daily customer traffic.
+  - Conducted UX reviews and paired with backend engineers on freight and logistics routing to tighten API response shapes and eliminate redundant round trips.
+
+Staff Frontend Developer — Riverbend Networks (Amsterdam, Netherlands)
+  Jan 2020 - Dec 2022
+  - Implemented responsive, accessible web interfaces for B2B SaaS billing using Figma and SVN, serving 25k monthly active users.
+  - Optimized automated component and end-to-end verification suites with SVN and HTML, catching visual regressions prior to merge.
+  - Conducted UX reviews and paired with backend engineers on customer support ticketing to tighten API response shapes and eliminate redundant round trips.
+
+Associate UI Engineer — Brightpath Pay (Seattle, WA)
+  Nov 2015 - Dec 2019
+  - Migrated interactive dashboards with sortable grids, multi-facet filters, and CSV exports for IoT sensor telemetry operations analysts.
+  - Optimized design-token pipelines bridging Figma specs and AngularJS utility classes, accelerating design-to-prod handoff by 55%.
+
+
+## Tech Stack
+Sass, CSS, AngularJS, JavaScript (ES6+), SVN, Figma, HTML
+
+## Selected Projects
+* Legacy Portal Modernization [JavaScript (ES6+), HTML, CSS, Sass]
+  Refactored mission-critical reporting screens with modular stylesheets, accessible tables, and faster client-side filtering across legacy browsers. Adopted for internal travel and hotel booking prototyping, reducing manual triage steps by 32%. Built supporting tooling with Webpack to validate edge cases and accelerate iterative testing.
+
+* Collaborative Kanban Workspace [JavaScript (ES6+), HTML, CSS, SVN]
+  Developed a drag-and-drop task board supporting keyboard shortcuts, optimistic card reordering, inline commenting, and offline draft recovery. Stress-tested with synthetic freight and logistics routing workloads averaging 664 requests per minute.
+
+* Financial Portfolio Tracker UI [JavaScript (ES6+), HTML, CSS, SVN]
+  Engineered interactive allocation charts, watchlist sorting, multi-currency toggles, and responsive mobile cards backed by live polling hooks. Improved workflow turnaround time by 25% during pilot evaluations for ad-tech real-time bidding.
+
+
+## Academic Background
+B.Tech Information Technology — Lakeshore College of Engineering (2015) | GPA: 3.29/4.0
+
+## Licenses & Certifications
+  - Google UX Design Professional Certificate

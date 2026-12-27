@@ -1,0 +1,34 @@
+ROSEMARY HALL
+rosemary.hall@example.com  //  +1 206 555 0106  //  Austin, TX
+https://rosemary-hall.example.com
+
+SUMMARY
+High-velocity Python Backend Developer with 1 year of production experience and deep fluency across Python, Celery, REST APIs and PostgreSQL. Known for picking up complex architectures quickly, owning features end to end, and raising automated testing standards.
+
+PROFESSIONAL EXPERIENCE
+Python Developer — Lumen Commerce (Chicago, IL)
+  Jan 2026 - Present
+  - Spearheaded structured observability dashboards and error budgets tied to Slack alerts, lowering mean time to recovery by 54%.
+  - Collaborated closely with frontend and product teams on IoT sensor telemetry to define SLAs, backward-compatible contracts, and phased rollout flags.
+  - Led API pagination, cursor indexing, and bulk-export endpoints for enterprise tenants handling 48k+ line items.
+
+
+TECHNICAL EXPERTISE
+Python | Celery | REST APIs | PostgreSQL | Linux | Git | Flask | RabbitMQ | Redis
+
+SELECTED PROJECTS
+* E-Commerce Inventory Microservice [Python, Flask, PostgreSQL, Redis]
+  Designed a stock-reservation microservice supporting optimistic locking, expiring holds, bulk catalog updates, and sub-50ms SKU availability checks under bursty flash-sale loads. Packaged with reproducible setup instructions and automated unit checks covering 84% of core logic. Built supporting tooling with AWS to validate edge cases and accelerate iterative testing.
+
+* Partner Webhook Relay [Python, Redis, Celery]
+  Built a signed outbound webhook delivery engine with HMAC verification headers, per-endpoint circuit breakers, delivery replay endpoints, and Prometheus latency metrics. Improved workflow turnaround time by 42% during pilot evaluations for healthcare scheduling. Incorporated Microservices into the production delivery path after benchmarking against simpler alternatives.
+
+* Async Document Processing Engine [Python, Celery, RabbitMQ, PostgreSQL]
+  Engineered a distributed ingestion pipeline that validates uploaded CSV and PDF batches asynchronously, retries transient failures with exponential backoff, and exposes status polling APIs. Adopted for internal property listings management prototyping, reducing manual triage steps by 55%.
+
+
+EDUCATION
+MCA — Oakridge University (2025) | GPA: 3.38/4.0
+
+PROFESSIONAL CERTIFICATIONS
+  - PCAP - Certified Associate in Python Programming

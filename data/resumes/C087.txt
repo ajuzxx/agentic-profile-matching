@@ -1,0 +1,45 @@
+Sean Houghton -- sean.houghton@example.com -- (216) 555-0186
+Location: San Diego, CA | Portfolio: https://sean-houghton.example.com
+------------------------------------------------------------------------
+
+:: Executive Summary
+--------------------
+Fast-learning Full Stack Developer (1 yr) delivering cloud-ready features with CSS, TS, Git and HTML. Known for picking up complex architectures quickly, owning features end to end, and raising automated testing standards.
+
+:: Experience
+-------------
+Junior Full Stack Developer — Silverline Pay (Austin, TX)
+  Jan 2026 - Present
+  - Refactored CI/CD checks covering linting, API contract validation, and UI smoke tests, reducing production hotfixes by 43%.
+  - Built feature-flag rollouts and A/B instrumentation for pricing and navigation experiments across 4 product squads.
+  - Led relational and document data models powering searchable catalogs, cutting p95 lookup latency down to 75ms.
+  - Launched containerized local and staging stacks using REST APIs, cutting new-developer environment setup from 2 days to 8 minutes.
+
+
+:: Technical Expertise
+----------------------
+  Languages: CSS, HTML, JavaScript, TS
+  Frameworks & Libraries: Angular, REST APIs
+  Databases & Messaging: MongoDB
+  Cloud & DevOps: CI/CD
+  Testing & Tooling: Git
+
+:: Selected Projects
+--------------------
+* Team Polling & Retro Board [MongoDB, JavaScript]
+  Developed a real-time retrospective tool with anonymous voting rounds, timer controls, action-item assignment, and Markdown summary exports. Stress-tested with synthetic insurance claims adjudication workloads averaging 485 requests per minute. Extended the architecture with ReactJS, replacing brittle manual steps with scripted checks.
+
+* Invoice & Expense Management Suite [REST APIs, JavaScript, HTML]
+  Engineered a multi-user billing app featuring recurring invoice generation, receipt uploads, approval workflows, and downloadable PDF statements. Stress-tested with synthetic cloud FinOps cost tracking workloads averaging 523 requests per minute. Used Node.js during the final refactoring milestone to improve maintainability and runtime efficiency.
+
+* Talent Screening & Interview Hub [TS, JavaScript, HTML]
+  Implemented candidate stage tracking, structured feedback rubrics, calendar slot coordination, and asynchronous email notifications. Stress-tested with synthetic ad-tech real-time bidding workloads averaging 547 requests per minute.
+
+
+:: Academic Background
+----------------------
+M.S. Computer Science — Suncrest University (2025)
+
+:: Credentials
+--------------
+  - AWS Certified Developer - Associate

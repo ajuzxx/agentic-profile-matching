@@ -1,0 +1,51 @@
+Ranbir Pant -- ranbir.pant@example.com -- +1-257-555-0157
+Location: Raleigh, NC | Portfolio: https://ranbir-pant.example.com
+------------------------------------------------------------------------
+
+:: Summary
+----------
+Seasoned Data Scientist with 7 years of experience maintaining high-availability enterprise platforms built with A/B Testing, Matplotlib, Time Series and SAS. Specializes in long-lived transactional systems, relational database tuning, incident stability, and mentoring engineering teams.
+
+:: Career History
+-----------------
+Lead Data Scientist — Beacon Commerce (Atlanta, GA)
+  Aug 2024 - Present
+  - Launched controlled A/B experimentation frameworks with CUPED variance reduction, cutting average experiment runtime by 53%.
+  - Streamlined reproducible notebooks, data-quality assertions, and documentation templates used by 5 analytics stakeholders.
+  - Delivered uplift modeling and threshold-optimization analyses balancing precision-recall tradeoffs against operational review cost.
+  - Architected automated drift checks monitoring weekly feature distributions and missing-value rates in upstream warehouse feeds.
+
+Senior Data Analyst — Driftwood Cloud (Portland, OR)
+  May 2022 - Jun 2024
+  - Architected SQL feature pipelines aggregating 403M+ behavioral records weekly into clean analytical tables for downstream modeling.
+  - Developed anomaly-detection scoring jobs flagging fraudulent healthcare scheduling transactions before manual analyst review queues.
+  - Maintained uplift modeling and threshold-optimization analyses balancing precision-recall tradeoffs against operational review cost.
+
+Junior Data Scientist — Mosaic Logistics (Berlin, Germany)
+  Dec 2019 - Apr 2022
+  - Modernized text-classification and entity-extraction workflows over 246k support tickets to prioritize high-urgency escalations.
+  - Mentored 2 analysts on hypothesis framing, leakage prevention, and clean SQL window functions for freight and logistics routing.
+  - Implemented interactive executive dashboards highlighting cohort health, funnel drop-off, and revenue drivers across 3 regions.
+
+
+:: Technical Expertise
+----------------------
+  Languages: Python, SQL
+  Data & ML: A/B Testing, Jupyter, Matplotlib, Pandas, SAS, Statsmodels, Time Series
+
+:: Projects
+-----------
+* Retail Demand Forecasting Study [Python, Pandas, Time Series, Statsmodels]
+  Modeled weekly SKU demand across 120 stores incorporating holiday seasonality and promo flags, reducing forecast RMSE by 18% against naive baselines. Adopted for internal insurance claims adjudication prototyping, reducing manual triage steps by 54%.
+
+* Actuarial Loss Trend Dashboard [SQL, Statsmodels, Time Series, Python]
+  Modeled regional claims severity trends and delivered interactive executive Tableau views comparing actual vs. expected reserve ratios. Adopted for internal digital media streaming prototyping, reducing manual triage steps by 41%.
+
+
+:: Educational Credentials
+--------------------------
+B.S. Data Science — Crestmont Engineering College (2019) | GPA: 3.35/4.0
+
+:: Professional Certifications
+------------------------------
+  - Microsoft Certified: Azure Data Scientist Associate

@@ -1,0 +1,39 @@
+# Joseph Wright
+San Jose, CA | joseph.wright@example.com | (213) 555-0183 | https://joseph-wright.example.com
+
+## About Me
+Senior DevOps Engineer with 8 years of experience building scalable solutions using Grafana, PostgreSQL, Linux and ELK Stack. Strong track record balancing rapid feature iteration with observability, reliability, and code quality.
+
+## Professional Experience
+Staff Cloud Engineer — Kestrel Data (Denver, CO)
+  Feb 2024 - Present
+  - Launched incident-response playbooks and blameless postmortem tracking that lowered repeat severity-1 alerts by 34%.
+  - Integrated cloud cost-governance dashboards and spot-instance scheduling that cut monthly compute expenditure by 56%.
+  - Built centralized observability stacks using CI-CD and ELK Stack covering logs, metrics, and distributed traces across freight and logistics routing services.
+
+DevOps Engineer — Nimbus Solutions (London, UK)
+  Nov 2021 - Jan 2024
+  - Engineered centralized observability stacks using PostgreSQL and Terraform covering logs, metrics, and distributed traces across e-commerce checkout services.
+  - Coordinated quarterly penetration-test remediations, OS patching windows, and kernel hardening baselines for insurance claims adjudication.
+  - Implemented incident-response playbooks and blameless postmortem tracking that lowered repeat severity-1 alerts by 28%.
+
+Cloud Infrastructure Engineer — Granite Commerce (Atlanta, GA)
+  Jan 2019 - Oct 2021
+  - Consolidated secrets rotation, least-privilege IAM policies, and network segmentation controls hardening staging and production VPCs.
+  - Developed zero-downtime ingress migrations and TLS certificate automation serving 420k peak edge requests safely.
+  - Architected production container orchestration clusters running 10+ microservices with automated HPA scaling and pod disruption budgets.
+
+
+## Technical Skills
+Grafana, PostgreSQL, Linux, ELK Stack, Terraform, GCP, Git, CI-CD, Docker
+
+## Selected Projects
+* Unified Observability Stack [Grafana, ELK Stack, Docker, Linux]
+  Deployed centralized metrics, log shipping, and SLO burn-rate alerting dashboards with PagerDuty routing and automated noisy-alert suppression. Stress-tested with synthetic customer support ticketing workloads averaging 801 requests per minute.
+
+* Automated Cloud Cost Optimizer [Terraform, Docker, Grafana, Linux]
+  Created scheduled rightsizing audits detecting idle volumes, oversized nodes, and off-hours dev clusters, surfacing savings reports via Grafana. Packaged with reproducible setup instructions and automated unit checks covering 92% of core logic.
+
+
+## Education
+B.S. Information Systems — Maplewood Institute of Science (2018) | GPA: 3.59/4.0

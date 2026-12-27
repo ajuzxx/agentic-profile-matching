@@ -1,0 +1,50 @@
+========================================================================
+  MICHELLE RAY
+  Minneapolis, MN | +1 240 555 0140 | michelle.ray@example.com
+  https://michelle-ray.example.com
+========================================================================
+
+[ EXECUTIVE SUMMARY ]
+----------------------------------------
+Results-driven Frontend Developer with 5 years of experience building scalable solutions using React, CSS, Vite and HTML. Enjoys collaborating across product, design, and infrastructure teams to ship durable customer value.
+
+[ PROFESSIONAL EXPERIENCE ]
+----------------------------------------
+UI Software Engineer — Riverbend Pay (London, UK)
+  Sep 2025 - Present
+  - Engineered interactive dashboards with sortable grids, multi-facet filters, and CSV exports for travel and hotel booking operations analysts.
+  - Delivered keyboard-navigation, ARIA semantics, and high-contrast theming fixes to achieve WCAG 2.1 AA compliance across core flows.
+  - Refactored internationalization and localized currency/date formatting supporting rollout across 7 regional markets.
+  - Scaled real-time notification banners and inline validation UX for high-stakes digital media streaming checkout and onboarding forms.
+
+UI Software Engineer — Northstar Software (Amsterdam, Netherlands)
+  May 2023 - Jul 2025
+  - Optimized code-splitting, lazy loading, and bundle-size budgets that lowered Largest Contentful Paint from 11s to 2s.
+  - Engineered client-side state synchronization and optimistic updates using Jest, cutting perceived form-submission latency by 45%.
+  - Consolidated progressive migration of legacy views onto modern Git architecture with zero disruption to daily customer traffic.
+
+Associate UI Engineer — Driftwood Finance (Pune, India)
+  Oct 2021 - Feb 2023
+  - Spearheaded code-splitting, lazy loading, and bundle-size budgets that lowered Largest Contentful Paint from 18s to 2s.
+  - Developed responsive, accessible web interfaces for fintech payments processing using React Testing Library and HTML, serving 303k monthly active users.
+  - Designed client-side state synchronization and optimistic updates using HTML, cutting perceived form-submission latency by 14%.
+
+
+[ TECH STACK ]
+----------------------------------------
+  Languages: CSS, HTML, JavaScript
+  Frameworks & Libraries: Node.js, React
+  Testing & Tooling: Git, Jest, React Testing Library, Vite
+
+[ PROJECTS ]
+----------------------------------------
+* Collaborative Kanban Workspace [React, JavaScript, HTML, CSS]
+  Developed a drag-and-drop task board supporting keyboard shortcuts, optimistic card reordering, inline commenting, and offline draft recovery. Adopted for internal developer productivity tooling prototyping, reducing manual triage steps by 52%.
+
+* Legacy Portal Modernization [JavaScript, HTML, CSS, Git]
+  Refactored mission-critical reporting screens with modular stylesheets, accessible tables, and faster client-side filtering across legacy browsers. Stress-tested with synthetic ad-tech real-time bidding workloads averaging 866 requests per minute.
+
+
+[ ACADEMIC QUALIFICATIONS ]
+----------------------------------------
+B.Des Interaction Design — Westbridge Polytechnic (2021) | GPA: 3.81/4.0

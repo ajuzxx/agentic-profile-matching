@@ -1,0 +1,42 @@
+KELLY DALY
+kelly.daly@example.com  //  247-555-0147  //  Toronto, Canada
+https://kelly-daly.example.com
+
+EXECUTIVE SUMMARY
+Senior Full Stack Developer bringing 6+ years of delivery experience across Tailwind, GraphQL, CSS and HTML in agile product environments. Enjoys collaborating across product, design, and infrastructure teams to ship durable customer value.
+
+EMPLOYMENT HISTORY
+Tech Lead - Web Platform — Stratos Solutions (New York, NY)
+  Sep 2024 - Present
+  - Maintained feature-flag rollouts and A/B instrumentation for pricing and navigation experiments across 8 product squads.
+  - Designed containerized local and staging stacks using CSS, cutting new-developer environment setup from 2 days to 15 minutes.
+  - Implemented internal operations consoles enabling support teams to resolve ed-tech learning management escalations 38% faster without DB access.
+  - Launched billing subscription tiers, invoice PDF exports, and proration logic integrated with sandbox payment webhooks.
+
+Product Engineer — Ironwood Health (Minneapolis, MN)
+  May 2023 - Aug 2024
+  - Owned cloud FinOps cost tracking features from initial technical discovery through production monitoring and iterative post-launch polish.
+  - Scaled containerized local and staging stacks using Java, cutting new-developer environment setup from 2 days to 13 minutes.
+
+Software Engineer - Full Stack — Codecraft Solutions (Austin, TX)
+  Jan 2021 - Apr 2023
+  - Refactored containerized local and staging stacks using CSS, cutting new-developer environment setup from 2 days to 12 minutes.
+  - Engineered unified authentication, session refresh, and role-based permissions across web client and server services for 88k users.
+
+
+TECHNICAL SKILLS
+Tailwind | GraphQL | CSS | HTML | Jest | JS | REST APIs | Next.js | Git | Java
+
+PROJECTS
+* Marketplace Listings & Messaging App [Next.js, JS, HTML, CSS]
+  Shipped a two-sided marketplace supporting filtered full-text search, image uploads, buyer-seller threads, saved alerts, and Redis session caching. Improved workflow turnaround time by 31% during pilot evaluations for online marketplace search.
+
+* Cloud Cost Visibility Web App [Next.js, JS, HTML, CSS]
+  Designed a full-stack FinOps portal aggregating tagged usage metrics, budget anomaly warnings, and department chargeback exports. Improved workflow turnaround time by 44% during pilot evaluations for cybersecurity alert triage.
+
+* SaaS Project Tracker Platform [Tailwind, JS, HTML, CSS]
+  Built a full-stack workspace with drag-and-drop sprint boards, JWT authentication, role-scoped REST APIs, activity timelines, and containerized local deployment. Improved workflow turnaround time by 38% during pilot evaluations for customer support ticketing.
+
+
+EDUCATIONAL CREDENTIALS
+MCA — Riverdale Institute of Technology (2020) | GPA: 3.91/4.0

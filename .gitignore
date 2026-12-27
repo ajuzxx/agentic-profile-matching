@@ -1,0 +1,64 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+# Environment variables
+.env
+
+# Vector database
+data/chroma_db/
+data/chunks.json
+
+# Agent memory
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Logs
+logs/
+*.jsonl
+
+# Development
+.pytest_cache/
+.ruff_cache/
+
+# candidate_profiles.json
+data/candidate_profiles.json
+data/reports/
+
+# One-off debug and manual smoke-test scripts
+scripts/check_tokens.py
+scripts/inspect_docx.py
+scripts/inspect_pdf.py
+scripts/test_agent.py
+scripts/test_bm25_search.py
+scripts/test_eligibility.py
+scripts/test_embedding.py
+scripts/test_hybrid_search.py
+scripts/test_parser.py
+scripts/test_requirements.py
+scripts/test_rrf.py
+scripts/test_schema.py
+scripts/test_skills.py
+scripts/test_vector_search.py
+
+# One-off debug and manual smoke-test scripts
+scripts/check_tokens.py
+scripts/inspect_docx.py
+scripts/inspect_pdf.py
+scripts/test_agent.py
+scripts/test_bm25_search.py
+scripts/test_eligibility.py
+scripts/test_embedding.py
+scripts/test_hybrid_search.py
+scripts/test_parser.py
+scripts/test_requirements.py
+scripts/test_rrf.py
+scripts/test_schema.py
+scripts/test_skills.py
+scripts/test_vector_search.py

@@ -1,0 +1,39 @@
+Declan Smith -- declan.smith@example.com -- +1-207-555-0177
+Location: Atlanta, GA | Portfolio: https://declan-smith.example.com
+------------------------------------------------------------------------
+
+:: Professional Summary
+-----------------------
+Hands-on Data Scientist bringing 1+ years of delivery experience across NumPy, Python, AWS Cloud and Tableau in agile product environments. Focused on measurable performance gains, clear technical communication, and maintainable architecture.
+
+:: Employment History
+---------------------
+Associate Data Scientist — Stratos Insights (Hyderabad, India)
+  Jan 2026 - Present
+  - Modernized KPI definitions in partnership with finance and product leads, resolving cross-team reporting discrepancies.
+  - Consolidated SQL feature pipelines aggregating 342M+ behavioral records weekly into clean analytical tables for downstream modeling.
+  - Streamlined time-series demand forecasting models that lowered inventory stockout error (MAPE) by 18% across peak cycles.
+
+
+:: Skills
+---------
+  Languages: Python, SQL
+  Data & ML: NumPy, Pandas, Tableau, XGBoost, scikit-learn
+  Cloud & DevOps: AWS Cloud
+
+:: Notable Projects
+-------------------
+* Customer Churn Prediction Pipeline [Python, SQL, Pandas, scikit-learn, XGBoost]
+  Built an end-to-end churn scoring pipeline combining RFM and support-ticket features, calibrated probabilities via isotonic regression, and lift charts for CRM targeting. Stress-tested with synthetic healthcare scheduling workloads averaging 701 requests per minute.
+
+* Support Ticket NLP Classifier [Python, Pandas, scikit-learn, SQL]
+  Trained a multi-class routing model over 90k historical tickets using TF-IDF and logistic/gradient-boosted ensembles with error-analysis notebooks. Stress-tested with synthetic IoT sensor telemetry workloads averaging 624 requests per minute.
+
+
+:: Academic Qualifications
+--------------------------
+M.S. Data Science — Lakeshore College of Engineering (2025) | GPA: 3.41/4.0
+
+:: Licenses & Certifications
+----------------------------
+  - IBM Data Science Professional Certificate

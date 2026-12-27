@@ -1,0 +1,47 @@
+Chakrika Sankaran -- chakrika.sankaran@example.com -- +1-216-555-0116
+Location: Boston, MA | Portfolio: https://chakrika-sankaran.example.com
+------------------------------------------------------------------------
+
+:: Summary
+----------
+Results-driven Frontend Developer bringing 3+ years of delivery experience across CSS, HTML, Sass and React in agile product environments. Focused on measurable performance gains, clear technical communication, and maintainable architecture.
+
+:: Work Experience
+------------------
+Frontend Developer — Vanguard Systems (Hyderabad, India)
+  Jul 2025 - Oct 2026
+  - Optimized code-splitting, lazy loading, and bundle-size budgets that lowered Largest Contentful Paint from 5s to 1s.
+  - Mentored 3 engineers on state-management boundaries, hook lifecycles, and clean CSS architecture for online marketplace search.
+  - Modernized internationalization and localized currency/date formatting supporting rollout across 8 regional markets.
+
+Associate UI Engineer — Quarry Retail (San Jose, CA)
+  Nov 2023 - Jun 2025
+  - Scaled progressive migration of legacy views onto modern Sass architecture with zero disruption to daily customer traffic.
+  - Delivered automated component and end-to-end verification suites with AWS and Vite, catching visual regressions prior to merge.
+
+
+::
+
+ Technical Skills
+-------------------
+  Languages: CSS, HTML, JavaScript, Sass
+  Frameworks & Libraries: Node.js, React
+  Cloud & DevOps: AWS, Docker
+  Testing & Tooling: Git, Vite, Webpack
+
+:: Technical Projects
+---------------------
+* Legacy Portal Modernization [JavaScript, HTML, CSS, Sass]
+  Refactored mission-critical reporting screens with modular stylesheets, accessible tables, and faster client-side filtering across legacy browsers. Stress-tested with synthetic customer support ticketing workloads averaging 689 requests per minute.
+
+* Collaborative Kanban Workspace [React, JavaScript, HTML, CSS]
+  Developed a drag-and-drop task board supporting keyboard shortcuts, optimistic card reordering, inline commenting, and offline draft recovery. Adopted for internal supply chain demand forecasting prototyping, reducing manual triage steps by 33%.
+
+
+:: Academic Qualifications
+--------------------------
+B.S. Software Engineering — Pineridge Technical College (2023) | GPA: 3.34/4.0
+
+:: Credentials
+--------------
+  - Meta Front-End Developer Professional Certificate
